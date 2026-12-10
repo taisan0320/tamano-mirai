@@ -49,20 +49,53 @@ export default function PrivacyPage() {
         下記お問い合わせ窓口にてお受けします。
       </p>
 
-      <h2>6. プライバシーポリシーの変更</h2>
+      <h2>6. アクセス解析ツールについて</h2>
+      <p>
+        当法人のウェブサイトでは、利用状況を把握してサイトを改善するために、
+        Google LLC が提供するアクセス解析ツール「Google アナリティクス」を利用しています。
+      </p>
+      <p>
+        Google アナリティクスは Cookie を使用して、閲覧したページ、閲覧日時、
+        ご利用の端末やブラウザ、おおよその地域などの情報を収集します。
+        これらの情報に、氏名やメールアドレスなど個人を直接特定する情報は含まれません。
+      </p>
+      <p>
+        収集を望まない場合は、ブラウザの設定で Cookie を無効にするか、
+        <a
+          href="https://tools.google.com/dlpage/gaoptout?hl=ja"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Google アナリティクス オプトアウト アドオン
+        </a>
+        をご利用ください。Google によるデータの取り扱いについては、
+        <a
+          href="https://policies.google.com/technologies/partner-sites?hl=ja"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Google のサービスを使用するサイトやアプリから収集した情報の Google による使用
+        </a>
+        をご確認ください。
+      </p>
+
+      <h2>7. プライバシーポリシーの変更</h2>
       <p>
         当法人は、必要に応じて本ポリシーを変更することがあります。
         変更後のポリシーは本ページにて公開します。
       </p>
 
-      <h2>7. お問い合わせ</h2>
+      <h2>8. お問い合わせ</h2>
       <p>
         プライバシーポリシーに関するお問い合わせは、以下までご連絡ください。<br />
         E-mail: info@npo-tamano-mirai.com<br />
         TEL: 090-1356-3655（平日9:00〜18:00）
       </p>
 
-        <p className="mt-8 text-[12px] text-ink-muted">制定日：2024年1月1日</p>
+        <p className="mt-8 text-[12px] text-ink-muted">
+          制定日：2024年1月1日<br />
+          改定日：2026年12月10日
+        </p>
       </div>
     </StaticPageLayout>
     </>

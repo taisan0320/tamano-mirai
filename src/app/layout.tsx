@@ -41,6 +41,23 @@ export default function RootLayout({
   // 新しいページが前の位置（ページ中ほど）から上へスーッと動いて見えてしまう。
   return (
     <html lang="ja" className="h-full">
+      <head>
+        {/* Google タグ（gtag.js）。Google アナリティクス 4 の計測用 */}
+        <script
+          async
+          src="https://www.googletagmanager.com/gtag/js?id=G-LPM6V5M5J3"
+        />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-LPM6V5M5J3');
+`,
+          }}
+        />
+      </head>
       <body className="min-h-full flex flex-col antialiased">
         <Header />
         <TopicBar />
